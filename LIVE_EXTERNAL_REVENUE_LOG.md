@@ -1,15 +1,15 @@
 # Kurox Big 3 x402 Revenue & Settlement Log
 
 > **Multi-Chain Merchant Treasury Flight Recorder**  
-> Last Synchronized: **2026-11-30 01:01:32 UTC**
+> Last Synchronized: **2026-11-30 09:49:43 UTC**
 
 ---
 
 ### 🏛️ Verified Merchant Treasury Wallets
-- **Base Mainnet (`eip155:8453`)**: [`0x80E0Ae84679b7f11bE171DaADd492FBECf628cd6`](https://basescan.org/address/0x80E0Ae84679b7f11bE171DaADd492FBECf628cd6) &bull; **`0.065000 USDC`**
+- **Base Mainnet (`eip155:8453`)**: [`0x80E0Ae84679b7f11bE171DaADd492FBECf628cd6`](https://basescan.org/address/0x80E0Ae84679b7f11bE171DaADd492FBECf628cd6) &bull; **`0.080000 USDC`**
 - **Solana Mainnet Owner**: `9wuMysgXwNhtQeqJgGByAiMYc4EjzZ5wUSmnjrrt3ffh`
 - **Solana Mainnet (`USDC ATA`)**: [`DD3A7jaXFeHcif9eYj6Vhomuxypat5Yxi8ow6wxz27yL`](https://solscan.io/account/DD3A7jaXFeHcif9eYj6Vhomuxypat5Yxi8ow6wxz27yL) &bull; **`0 USDC`**
-- **Verified External Settlements (Post-Rebind Active Vaults)**: **25 tx** &bull; **`$0.221000 USDC`**
+- **Verified External Settlements (Post-Rebind Active Vaults)**: **27 tx** &bull; **`$0.236000 USDC`**
 
 ---
 
@@ -17,6 +17,8 @@
 
 | Timestamp (UTC) | Server | Payer Wallet | Amount | Endpoint | Explorer Link |
 | :--- | :--- | :--- | :---: | :--- | :--- |
+| 2026-11-30 09:17:36 | Base x402 (on-chain) | [`0x171d8021...`](https://basescan.org/address/0x171d8021b98c53dcbb3c9c30cbbbeb1b01850fca) | `$0.0050 USDC` | `on-chain USDC` | [`0x5ee3f3da...`](https://basescan.org/tx/0x5ee3f3da80173933a52277c99e103d368b8adf01c3a27d8b32930458019f8c2f) |
+| 2026-11-30 05:00:54 | CanaryGuard-402 | [`0xeda6e120...`](https://basescan.org/address/0xeda6e1203f26d0e68a0d57c10317ae03a093d776) | `$0.0100 USDC` | `/v1/sanitize` | [`0xaf75eb1d...`](https://basescan.org/tx/0xaf75eb1dd2a0a73fa2d4ca5a2e3cdbba13da58ae0ea73a7ce07e1aa84c75e7c2) |
 | 2026-11-27 21:01:10 | CanaryGuard-402 | [`0x0bbd2fec...`](https://basescan.org/address/0x0bbd2fec713482d888b6d7d7ea7ec8c632297aa8) | `$0.0100 USDC` | `/v1/url-agent-readiness` | [`0xde67c899...`](https://basescan.org/tx/0xde67c899ad061e9096798589010aebaaebf23217e3a3eff121dc0e17331c8bac) |
 | 2026-11-26 09:05:14 | Base x402 (on-chain) | [`0x171d8021...`](https://basescan.org/address/0x171d8021b98c53dcbb3c9c30cbbbeb1b01850fca) | `$0.0050 USDC` | `on-chain USDC` | [`0x76cdd236...`](https://basescan.org/tx/0x76cdd23635d05a295b8bff218bf6c0efde25758ca03164df36f2e3ccc3618a3c) |
 | 2026-11-26 03:18:53 | Base x402 (on-chain) | [`0xa1d1c0cf...`](https://basescan.org/address/0xa1d1c0cf717402ff3651aa4873ccf96410b01978) | `$0.0050 USDC` | `on-chain USDC` | [`0x09f851cf...`](https://basescan.org/tx/0x09f851cf375fd456ed8af850275dcc9d45751ee9309c8984d9b199c9f295ee51) |
