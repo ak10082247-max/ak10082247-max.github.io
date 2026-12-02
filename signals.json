@@ -10,7 +10,7 @@
       "url": "https://agentfuel402.ak10082247.workers.dev/",
       "title": "\u26a1 AgentFuel402: B2B Intent Leads, Clean Markdown & REA API (x402 + Apify Card)",
       "content_text": "Consume real-time B2B engineering buying intent leads ($0.010), prompt-safe Markdown ($0.005), and SDK breaking-change diffs ($0.005) via pay-per-call x402 V2 on Base/Solana or Credit Card on Apify Store (https://apify.com/kuroxreal).",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
       "tags": [
         "agentfuel402",
         "x402",
@@ -34,11 +34,11 @@
       ]
     },
     {
-      "id": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
-      "url": "https://rugshield-402.onrender.com/?token=569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
-      "title": "[SOLANA] $GROKTIMUS - not_performed (pay $0.010 USDC for full swap simulation)",
-      "content_text": "Pre-trade safety check for SOLANA token $GROKTIMUS (569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump) with $98,879 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
+      "id": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+      "url": "https://rugshield-402.onrender.com/?token=7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+      "title": "[SOLANA] $CatBoy - not_performed (pay $0.010 USDC for full swap simulation)",
+      "content_text": "Pre-trade safety check for SOLANA token $CatBoy (7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump) with $109,898 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
       "tags": [
         "solana",
         "x402",
@@ -47,87 +47,12 @@
       ],
       "attachments": [
         {
-          "url": "https://rugshield-402.onrender.com/?token=569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+          "url": "https://rugshield-402.onrender.com/?token=7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
           "mime_type": "text/html",
           "title": "Web Terminal"
         },
         {
-          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
-          "mime_type": "application/json",
-          "title": "Solana Action"
-        }
-      ]
-    },
-    {
-      "id": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-      "url": "https://rugshield-402.onrender.com/?token=AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-      "title": "[SOLANA] $STEADY - not_performed (pay $0.010 USDC for full swap simulation)",
-      "content_text": "Pre-trade safety check for SOLANA token $STEADY (AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT) with $95,254 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
-      "tags": [
-        "solana",
-        "x402",
-        "security",
-        "honeypot"
-      ],
-      "attachments": [
-        {
-          "url": "https://rugshield-402.onrender.com/?token=AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-          "mime_type": "text/html",
-          "title": "Web Terminal"
-        },
-        {
-          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-          "mime_type": "application/json",
-          "title": "Solana Action"
-        }
-      ]
-    },
-    {
-      "id": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
-      "url": "https://rugshield-402.onrender.com/?token=9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
-      "title": "[SOLANA] $SICLA - not_performed (pay $0.010 USDC for full swap simulation)",
-      "content_text": "Pre-trade safety check for SOLANA token $SICLA (9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump) with $55,862 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
-      "tags": [
-        "solana",
-        "x402",
-        "security",
-        "honeypot"
-      ],
-      "attachments": [
-        {
-          "url": "https://rugshield-402.onrender.com/?token=9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
-          "mime_type": "text/html",
-          "title": "Web Terminal"
-        },
-        {
-          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
-          "mime_type": "application/json",
-          "title": "Solana Action"
-        }
-      ]
-    },
-    {
-      "id": "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
-      "url": "https://rugshield-402.onrender.com/?token=MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
-      "title": "[SOLANA] $FI - not_performed (pay $0.010 USDC for full swap simulation)",
-      "content_text": "Pre-trade safety check for SOLANA token $FI (MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump) with $72,024 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
-      "tags": [
-        "solana",
-        "x402",
-        "security",
-        "honeypot"
-      ],
-      "attachments": [
-        {
-          "url": "https://rugshield-402.onrender.com/?token=MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
-          "mime_type": "text/html",
-          "title": "Web Terminal"
-        },
-        {
-          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
+          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
           "mime_type": "application/json",
           "title": "Solana Action"
         }
@@ -137,8 +62,8 @@
       "id": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
       "url": "https://rugshield-402.onrender.com/?token=4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
       "title": "[SOLANA] $XMAS - not_performed (pay $0.010 USDC for full swap simulation)",
-      "content_text": "Pre-trade safety check for SOLANA token $XMAS (4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump) with $59,818 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
+      "content_text": "Pre-trade safety check for SOLANA token $XMAS (4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump) with $71,456 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
       "tags": [
         "solana",
         "x402",
@@ -159,11 +84,11 @@
       ]
     },
     {
-      "id": "9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump",
-      "url": "https://rugshield-402.onrender.com/?token=9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump",
-      "title": "[SOLANA] $MUUNGKEY - not_performed (pay $0.010 USDC for full swap simulation)",
-      "content_text": "Pre-trade safety check for SOLANA token $MUUNGKEY (9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump) with $22,622 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
+      "id": "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
+      "url": "https://rugshield-402.onrender.com/?token=Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
+      "title": "[SOLANA] $BIBBLOOP - not_performed (pay $0.010 USDC for full swap simulation)",
+      "content_text": "Pre-trade safety check for SOLANA token $BIBBLOOP (Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump) with $39,070 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
       "tags": [
         "solana",
         "x402",
@@ -172,23 +97,23 @@
       ],
       "attachments": [
         {
-          "url": "https://rugshield-402.onrender.com/?token=9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump",
+          "url": "https://rugshield-402.onrender.com/?token=Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
           "mime_type": "text/html",
           "title": "Web Terminal"
         },
         {
-          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump",
+          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
           "mime_type": "application/json",
           "title": "Solana Action"
         }
       ]
     },
     {
-      "id": "7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
-      "url": "https://rugshield-402.onrender.com/?token=7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
-      "title": "[SOLANA] $xoxa - not_performed (pay $0.010 USDC for full swap simulation)",
-      "content_text": "Pre-trade safety check for SOLANA token $xoxa (7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump) with $1,999 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
+      "id": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+      "url": "https://rugshield-402.onrender.com/?token=BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+      "title": "[SOLANA] $XRP1000 - not_performed (pay $0.010 USDC for full swap simulation)",
+      "content_text": "Pre-trade safety check for SOLANA token $XRP1000 (BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump) with $4,540 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
       "tags": [
         "solana",
         "x402",
@@ -197,23 +122,23 @@
       ],
       "attachments": [
         {
-          "url": "https://rugshield-402.onrender.com/?token=7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
+          "url": "https://rugshield-402.onrender.com/?token=BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
           "mime_type": "text/html",
           "title": "Web Terminal"
         },
         {
-          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
+          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
           "mime_type": "application/json",
           "title": "Solana Action"
         }
       ]
     },
     {
-      "id": "AqmdZvNtiDbMq5SifeZGNc8ydDidp1sLr6AtbqqCs5S2",
-      "url": "https://rugshield-402.onrender.com/?token=AqmdZvNtiDbMq5SifeZGNc8ydDidp1sLr6AtbqqCs5S2",
-      "title": "[SOLANA] $RUGR - not_performed (pay $0.010 USDC for full swap simulation)",
-      "content_text": "Pre-trade safety check for SOLANA token $RUGR (AqmdZvNtiDbMq5SifeZGNc8ydDidp1sLr6AtbqqCs5S2) with $3,749 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=AqmdZvNtiDbMq5SifeZGNc8ydDidp1sLr6AtbqqCs5S2 | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=AqmdZvNtiDbMq5SifeZGNc8ydDidp1sLr6AtbqqCs5S2",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
+      "id": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "url": "https://rugshield-402.onrender.com/?token=DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "title": "[SOLANA] $CBUCKS - not_performed (pay $0.010 USDC for full swap simulation)",
+      "content_text": "Pre-trade safety check for SOLANA token $CBUCKS (DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump) with $261,262 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
       "tags": [
         "solana",
         "x402",
@@ -222,23 +147,23 @@
       ],
       "attachments": [
         {
-          "url": "https://rugshield-402.onrender.com/?token=AqmdZvNtiDbMq5SifeZGNc8ydDidp1sLr6AtbqqCs5S2",
+          "url": "https://rugshield-402.onrender.com/?token=DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
           "mime_type": "text/html",
           "title": "Web Terminal"
         },
         {
-          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=AqmdZvNtiDbMq5SifeZGNc8ydDidp1sLr6AtbqqCs5S2",
+          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
           "mime_type": "application/json",
           "title": "Solana Action"
         }
       ]
     },
     {
-      "id": "H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump",
-      "url": "https://rugshield-402.onrender.com/?token=H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump",
-      "title": "[SOLANA] $PIGOGO - not_performed (pay $0.010 USDC for full swap simulation)",
-      "content_text": "Pre-trade safety check for SOLANA token $PIGOGO (H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump) with $2,302 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
+      "id": "CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
+      "url": "https://rugshield-402.onrender.com/?token=CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
+      "title": "[SOLANA] $BUFFETT - not_performed (pay $0.010 USDC for full swap simulation)",
+      "content_text": "Pre-trade safety check for SOLANA token $BUFFETT (CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp) with $3,664 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
       "tags": [
         "solana",
         "x402",
@@ -247,23 +172,23 @@
       ],
       "attachments": [
         {
-          "url": "https://rugshield-402.onrender.com/?token=H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump",
+          "url": "https://rugshield-402.onrender.com/?token=CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
           "mime_type": "text/html",
           "title": "Web Terminal"
         },
         {
-          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump",
+          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
           "mime_type": "application/json",
           "title": "Solana Action"
         }
       ]
     },
     {
-      "id": "GtNgdEufqsoXaGBcefamqCA3VQkPS6D5rPXNV5Eppump",
-      "url": "https://rugshield-402.onrender.com/?token=GtNgdEufqsoXaGBcefamqCA3VQkPS6D5rPXNV5Eppump",
-      "title": "[SOLANA] $PUMPDOG - not_performed (pay $0.010 USDC for full swap simulation)",
-      "content_text": "Pre-trade safety check for SOLANA token $PUMPDOG (GtNgdEufqsoXaGBcefamqCA3VQkPS6D5rPXNV5Eppump) with live pool telemetry. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=GtNgdEufqsoXaGBcefamqCA3VQkPS6D5rPXNV5Eppump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=GtNgdEufqsoXaGBcefamqCA3VQkPS6D5rPXNV5Eppump",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
+      "id": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
+      "url": "https://rugshield-402.onrender.com/?token=7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
+      "title": "[SOLANA] $$XMAS - not_performed (pay $0.010 USDC for full swap simulation)",
+      "content_text": "Pre-trade safety check for SOLANA token $$XMAS (7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump) with $20,909 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
       "tags": [
         "solana",
         "x402",
@@ -272,23 +197,23 @@
       ],
       "attachments": [
         {
-          "url": "https://rugshield-402.onrender.com/?token=GtNgdEufqsoXaGBcefamqCA3VQkPS6D5rPXNV5Eppump",
+          "url": "https://rugshield-402.onrender.com/?token=7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
           "mime_type": "text/html",
           "title": "Web Terminal"
         },
         {
-          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=GtNgdEufqsoXaGBcefamqCA3VQkPS6D5rPXNV5Eppump",
+          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
           "mime_type": "application/json",
           "title": "Solana Action"
         }
       ]
     },
     {
-      "id": "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump",
-      "url": "https://rugshield-402.onrender.com/?token=GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump",
-      "title": "[SOLANA] $SOLMAN - not_performed (pay $0.010 USDC for full swap simulation)",
-      "content_text": "Pre-trade safety check for SOLANA token $SOLMAN (GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump) with $11,076 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
+      "id": "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump",
+      "url": "https://rugshield-402.onrender.com/?token=CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump",
+      "title": "[SOLANA] $CINU - not_performed (pay $0.010 USDC for full swap simulation)",
+      "content_text": "Pre-trade safety check for SOLANA token $CINU (CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump) with $33,655 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
       "tags": [
         "solana",
         "x402",
@@ -297,23 +222,23 @@
       ],
       "attachments": [
         {
-          "url": "https://rugshield-402.onrender.com/?token=GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump",
+          "url": "https://rugshield-402.onrender.com/?token=CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump",
           "mime_type": "text/html",
           "title": "Web Terminal"
         },
         {
-          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump",
+          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump",
           "mime_type": "application/json",
           "title": "Solana Action"
         }
       ]
     },
     {
-      "id": "3pQpDzGbwM7rkNLy6ZrQRrde24J2qZ4fiwC2axbqhkws",
-      "url": "https://rugshield-402.onrender.com/?token=3pQpDzGbwM7rkNLy6ZrQRrde24J2qZ4fiwC2axbqhkws",
-      "title": "[SOLANA] $FROST - not_performed (pay $0.010 USDC for full swap simulation)",
-      "content_text": "Pre-trade safety check for SOLANA token $FROST (3pQpDzGbwM7rkNLy6ZrQRrde24J2qZ4fiwC2axbqhkws) with $0 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=3pQpDzGbwM7rkNLy6ZrQRrde24J2qZ4fiwC2axbqhkws | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=3pQpDzGbwM7rkNLy6ZrQRrde24J2qZ4fiwC2axbqhkws",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
+      "id": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
+      "url": "https://rugshield-402.onrender.com/?token=8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
+      "title": "[SOLANA] $BUFFET - not_performed (pay $0.010 USDC for full swap simulation)",
+      "content_text": "Pre-trade safety check for SOLANA token $BUFFET (8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump) with $21,223 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
       "tags": [
         "solana",
         "x402",
@@ -322,12 +247,87 @@
       ],
       "attachments": [
         {
-          "url": "https://rugshield-402.onrender.com/?token=3pQpDzGbwM7rkNLy6ZrQRrde24J2qZ4fiwC2axbqhkws",
+          "url": "https://rugshield-402.onrender.com/?token=8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
           "mime_type": "text/html",
           "title": "Web Terminal"
         },
         {
-          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=3pQpDzGbwM7rkNLy6ZrQRrde24J2qZ4fiwC2axbqhkws",
+          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
+          "mime_type": "application/json",
+          "title": "Solana Action"
+        }
+      ]
+    },
+    {
+      "id": "7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump",
+      "url": "https://rugshield-402.onrender.com/?token=7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump",
+      "title": "[SOLANA] $Appix0 - not_performed (pay $0.010 USDC for full swap simulation)",
+      "content_text": "Pre-trade safety check for SOLANA token $Appix0 (7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump) with $44,833 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
+      "tags": [
+        "solana",
+        "x402",
+        "security",
+        "honeypot"
+      ],
+      "attachments": [
+        {
+          "url": "https://rugshield-402.onrender.com/?token=7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump",
+          "mime_type": "text/html",
+          "title": "Web Terminal"
+        },
+        {
+          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump",
+          "mime_type": "application/json",
+          "title": "Solana Action"
+        }
+      ]
+    },
+    {
+      "id": "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump",
+      "url": "https://rugshield-402.onrender.com/?token=Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump",
+      "title": "[SOLANA] $OFFCUT - not_performed (pay $0.010 USDC for full swap simulation)",
+      "content_text": "Pre-trade safety check for SOLANA token $OFFCUT (Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump) with $20,125 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
+      "tags": [
+        "solana",
+        "x402",
+        "security",
+        "honeypot"
+      ],
+      "attachments": [
+        {
+          "url": "https://rugshield-402.onrender.com/?token=Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump",
+          "mime_type": "text/html",
+          "title": "Web Terminal"
+        },
+        {
+          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump",
+          "mime_type": "application/json",
+          "title": "Solana Action"
+        }
+      ]
+    },
+    {
+      "id": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
+      "url": "https://rugshield-402.onrender.com/?token=EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
+      "title": "[SOLANA] $PumpMas - not_performed (pay $0.010 USDC for full swap simulation)",
+      "content_text": "Pre-trade safety check for SOLANA token $PumpMas (EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump) with $31,306 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
+      "tags": [
+        "solana",
+        "x402",
+        "security",
+        "honeypot"
+      ],
+      "attachments": [
+        {
+          "url": "https://rugshield-402.onrender.com/?token=EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
+          "mime_type": "text/html",
+          "title": "Web Terminal"
+        },
+        {
+          "url": "https://rugshield-402.onrender.com/api/actions/scan?token=EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
           "mime_type": "application/json",
           "title": "Solana Action"
         }
@@ -337,8 +337,8 @@
       "id": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "url": "https://rugshield-402.onrender.com/?token=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "title": "[SOLANA] $Bonk - not_performed (pay $0.010 USDC for full swap simulation)",
-      "content_text": "Pre-trade safety check for SOLANA token $Bonk (DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263) with $217,577 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
+      "content_text": "Pre-trade safety check for SOLANA token $Bonk (DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263) with $216,145 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
       "tags": [
         "solana",
         "x402",
@@ -362,8 +362,8 @@
       "id": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
       "url": "https://rugshield-402.onrender.com/?token=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
       "title": "[SOLANA] $$WIF - not_performed (pay $0.010 USDC for full swap simulation)",
-      "content_text": "Pre-trade safety check for SOLANA token $$WIF (EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm) with $4,046,602 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
+      "content_text": "Pre-trade safety check for SOLANA token $$WIF (EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm) with $3,977,203 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
       "tags": [
         "solana",
         "x402",
@@ -387,8 +387,8 @@
       "id": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
       "url": "https://rugshield-402.onrender.com/?token=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
       "title": "[SOLANA] $POPCAT - not_performed (pay $0.010 USDC for full swap simulation)",
-      "content_text": "Pre-trade safety check for SOLANA token $POPCAT (7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr) with $2,378,494 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
-      "date_published": "2026-12-01T11:45:24.978552+00:00",
+      "content_text": "Pre-trade safety check for SOLANA token $POPCAT (7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr) with $2,328,376 live pool liquidity. not_performed (pay $0.010 USDC for full swap simulation). Run full on-chain swap simulation ($0.010 USDC): https://rugshield-402.onrender.com/?token=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr | Action API: https://rugshield-402.onrender.com/api/actions/scan?token=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+      "date_published": "2026-12-02T09:58:19.364690+00:00",
       "tags": [
         "solana",
         "x402",
