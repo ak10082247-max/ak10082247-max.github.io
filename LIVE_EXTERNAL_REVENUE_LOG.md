@@ -1,15 +1,15 @@
 # Kurox Big 3 x402 Revenue & Settlement Log
 
 > **Multi-Chain Merchant Treasury Flight Recorder**  
-> Last Synchronized: **2026-12-05 21:40:39 UTC**
+> Last Synchronized: **2026-12-06 02:45:30 UTC**
 
 ---
 
 ### 🏛️ Verified Merchant Treasury Wallets
-- **Base Mainnet (`eip155:8453`)**: [`0x80E0Ae84679b7f11bE171DaADd492FBECf628cd6`](https://basescan.org/address/0x80E0Ae84679b7f11bE171DaADd492FBECf628cd6) &bull; **`0.085000 USDC`**
+- **Base Mainnet (`eip155:8453`)**: [`0x80E0Ae84679b7f11bE171DaADd492FBECf628cd6`](https://basescan.org/address/0x80E0Ae84679b7f11bE171DaADd492FBECf628cd6) &bull; **`0.095000 USDC`**
 - **Solana Mainnet Owner**: `9wuMysgXwNhtQeqJgGByAiMYc4EjzZ5wUSmnjrrt3ffh`
 - **Solana Mainnet (`USDC ATA`)**: [`DD3A7jaXFeHcif9eYj6Vhomuxypat5Yxi8ow6wxz27yL`](https://solscan.io/account/DD3A7jaXFeHcif9eYj6Vhomuxypat5Yxi8ow6wxz27yL) &bull; **`0 USDC`**
-- **Verified External Settlements (Post-Rebind Active Vaults)**: **28 tx** &bull; **`$0.241000 USDC`**
+- **Verified External Settlements (Post-Rebind Active Vaults)**: **29 tx** &bull; **`$0.251000 USDC`**
 
 ---
 
@@ -17,6 +17,7 @@
 
 | Timestamp (UTC) | Server | Payer Wallet | Amount | Endpoint | Explorer Link |
 | :--- | :--- | :--- | :---: | :--- | :--- |
+| 2026-12-05 22:00:29 | CanaryGuard-402 | [`0xeda6e120...`](https://basescan.org/address/0xeda6e1203f26d0e68a0d57c10317ae03a093d776) | `$0.0100 USDC` | `/v1/sanitize` | [`0xc4b1fb6c...`](https://basescan.org/tx/0xc4b1fb6c7cca652a724eee8840398ef1b57ce66794d39c2a869a6aa1c9d1a14c) |
 | 2026-12-03 09:10:20 | Base x402 (on-chain) | [`0x171d8021...`](https://basescan.org/address/0x171d8021b98c53dcbb3c9c30cbbbeb1b01850fca) | `$0.0050 USDC` | `on-chain USDC` | [`0x8a2db848...`](https://basescan.org/tx/0x8a2db848ab10f1939434c9e904676fbcec0a11157ab1ff3a17802cbd12f150ef) |
 | 2026-11-30 09:17:36 | Base x402 (on-chain) | [`0x171d8021...`](https://basescan.org/address/0x171d8021b98c53dcbb3c9c30cbbbeb1b01850fca) | `$0.0050 USDC` | `on-chain USDC` | [`0x5ee3f3da...`](https://basescan.org/tx/0x5ee3f3da80173933a52277c99e103d368b8adf01c3a27d8b32930458019f8c2f) |
 | 2026-11-30 05:00:54 | CanaryGuard-402 | [`0xeda6e120...`](https://basescan.org/address/0xeda6e1203f26d0e68a0d57c10317ae03a093d776) | `$0.0100 USDC` | `/v1/sanitize` | [`0xaf75eb1d...`](https://basescan.org/tx/0xaf75eb1dd2a0a73fa2d4ca5a2e3cdbba13da58ae0ea73a7ce07e1aa84c75e7c2) |
