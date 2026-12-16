@@ -1,7 +1,17 @@
 {
-  "last_base_block": 70863506,
+  "last_base_block": 71105886,
   "last_solana_signature": "4Zh8osKA84PsDumVLG41MuKwbSyY2Qx85m1ZdCoouoLKiGtKf63rP6cYdZyZP9N1XJ95AT7z4TDjLA7vE7NuHzhL",
   "external_deliveries": [
+    {
+      "timestamp": "2026-12-16T03:26:49+00:00",
+      "chain": "base",
+      "server": "CanaryGuard-402",
+      "payer": "0x79f896ff38691931fc2494610c106ad755e6f758",
+      "amount_usdc": 0.01,
+      "endpoint": "/v1/sanitize",
+      "tx_hash": "0x2d40833f058611776bbfb60b13077a4e20fcbabea0d7926c2e30af19220ee270",
+      "block": 71006169
+    },
     {
       "timestamp": "2026-12-15T19:08:17+00:00",
       "chain": "base",
