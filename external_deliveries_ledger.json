@@ -1,7 +1,37 @@
 {
-  "last_base_block": 71105886,
+  "last_base_block": 71292726,
   "last_solana_signature": "4Zh8osKA84PsDumVLG41MuKwbSyY2Qx85m1ZdCoouoLKiGtKf63rP6cYdZyZP9N1XJ95AT7z4TDjLA7vE7NuHzhL",
   "external_deliveries": [
+    {
+      "timestamp": "2026-12-16T19:08:23+00:00",
+      "chain": "base",
+      "server": "Base x402 (on-chain)",
+      "payer": "0x679ecda12e6a1f9fbe16dd91f73c43b86a1f54b2",
+      "amount_usdc": 0.01,
+      "endpoint": "on-chain USDC",
+      "tx_hash": "0x30532531358086198486fb07fad00e488d1c9ce01236cbebc44cd2a0843be8ac",
+      "block": 71288641
+    },
+    {
+      "timestamp": "2026-12-16T14:00:37+00:00",
+      "chain": "base",
+      "server": "CanaryGuard-402",
+      "payer": "0xeda6e1203f26d0e68a0d57c10317ae03a093d776",
+      "amount_usdc": 0.01,
+      "endpoint": "/v1/sanitize",
+      "tx_hash": "0x10eaeaa8351fee9c28b89a6ee468ac5cd9e8ee0394fd5fdd550c8ed3e855d554",
+      "block": 71196307
+    },
+    {
+      "timestamp": "2026-12-16T09:00:51+00:00",
+      "chain": "base",
+      "server": "CanaryGuard-402",
+      "payer": "0xeda6e1203f26d0e68a0d57c10317ae03a093d776",
+      "amount_usdc": 0.01,
+      "endpoint": "/v1/sanitize",
+      "tx_hash": "0x926bed4e9464402efb9c714b9d7a4812220315f7654c0d07c4c44f40e1a1e1b0",
+      "block": 71106377
+    },
     {
       "timestamp": "2026-12-16T03:26:49+00:00",
       "chain": "base",
