@@ -1,7 +1,25 @@
 {
-  "last_base_block": 71292726,
+  "last_base_block": 71393864,
   "last_solana_signature": "4Zh8osKA84PsDumVLG41MuKwbSyY2Qx85m1ZdCoouoLKiGtKf63rP6cYdZyZP9N1XJ95AT7z4TDjLA7vE7NuHzhL",
   "external_deliveries": [
+    {
+      "timestamp": "2026-12-16T22:54:26.935Z",
+      "chain": "solana",
+      "server": "CanaryGuard-402",
+      "payer": "5ipf9auzpvppfzv18du2mag6fhvhehxosh7thiqvbldw",
+      "amount_usdc": 0.01,
+      "endpoint": "/v1/sanitize",
+      "tx_hash": "1nSrYuxL6zVAdfDSGgcW9LfPnS23Vsv3TT4Bz4vBna1oVeyHGV25VLXDh6G55dLY9qNvhbxVg6gX8q8zZpD221a"
+    },
+    {
+      "timestamp": "2026-12-16T22:32:05.090Z",
+      "chain": "solana",
+      "server": "CanaryGuard-402",
+      "payer": "5ipf9auzpvppfzv18du2mag6fhvhehxosh7thiqvbldw",
+      "amount_usdc": 0.01,
+      "endpoint": "/v1/sanitize",
+      "tx_hash": "2KVxW1S4zucetKKceo8nunT2W5QhvY8dmsoPvGpWMbXSFqog968mAvA2C5nUMi3kxgG4jgpgCg3dNLGBNmcwGTdS"
+    },
     {
       "timestamp": "2026-12-16T19:08:23+00:00",
       "chain": "base",
