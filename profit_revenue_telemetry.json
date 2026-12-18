@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_utc": "2026-12-18T19:08:58.468765+00:00",
+  "generated_utc": "2026-12-18T22:45:24.411113+00:00",
   "scope": "Active Big-3 & Kurox Channels Only (AgentFuel402, CanaryGuard 402, RugShield 402, Kurox Stripe/npm, GEO Bureau)",
   "excluded_legacy": [
     "guard402",
@@ -61,7 +61,7 @@
         "health": {
           "ok": true,
           "status_code": 200,
-          "latency_ms": 71.2,
+          "latency_ms": 102.7,
           "version": "1.0.0"
         },
         "buffer_stats": null
@@ -76,15 +76,15 @@
         "health": {
           "ok": true,
           "status_code": 200,
-          "latency_ms": 55.2,
+          "latency_ms": 80.0,
           "version": "1.3.0"
         },
         "buffer_stats": {
           "buffer_count": 200,
           "paid_count": 6,
           "unpaid_probe_count": 200,
-          "avg_latency_ms": 4.95,
-          "latest_hit_utc": "2026-12-18T19:08:14.815Z",
+          "avg_latency_ms": 1.06,
+          "latest_hit_utc": "2026-12-18T22:44:58.167Z",
           "top_endpoints": [
             {
               "endpoint": "/mcp",
@@ -92,49 +92,49 @@
             },
             {
               "endpoint": "/v1/sanitize",
-              "hits": 39
-            },
-            {
-              "endpoint": "/",
-              "hits": 14
+              "hits": 41
             },
             {
               "endpoint": "/bounty.html",
-              "hits": 9
+              "hits": 11
+            },
+            {
+              "endpoint": "/",
+              "hits": 11
             },
             {
               "endpoint": "/openapi.json",
-              "hits": 7
+              "hits": 9
             },
             {
-              "endpoint": "/v1/risk/full_audit",
-              "hits": 6
+              "endpoint": "/.well-known/x402",
+              "hits": 3
             }
           ],
           "top_user_agents": [
             {
               "agent": "lumiere-paycheck-prober/1.0",
-              "hits": 47
+              "hits": 37
+            },
+            {
+              "agent": "KeptvowBot/1.0",
+              "hits": 24
             },
             {
               "agent": "none",
-              "hits": 14
+              "hits": 12
             },
             {
               "agent": "node",
-              "hits": 11
-            },
-            {
-              "agent": "httpx / Syndicator",
-              "hits": 9
+              "hits": 12
             },
             {
               "agent": "JarvisClaw-HealthCheck/1.0",
               "hits": 9
             },
             {
-              "agent": "x402-observer/1.0",
-              "hits": 9
+              "agent": "Glama/1.0",
+              "hits": 8
             }
           ]
         }
@@ -149,23 +149,23 @@
         "health": {
           "ok": true,
           "status_code": 200,
-          "latency_ms": 31.6,
+          "latency_ms": 96.8,
           "version": "1.3.0"
         },
         "buffer_stats": {
           "buffer_count": 200,
           "paid_count": 0,
           "unpaid_probe_count": 200,
-          "avg_latency_ms": 13.51,
-          "latest_hit_utc": "2026-12-18T19:08:14.847Z",
+          "avg_latency_ms": 15.82,
+          "latest_hit_utc": "2026-12-18T22:44:58.257Z",
           "top_endpoints": [
             {
               "endpoint": "/mcp",
-              "hits": 67
+              "hits": 85
             },
             {
               "endpoint": "/v1/scan",
-              "hits": 25
+              "hits": 28
             },
             {
               "endpoint": "/v1/scan/preview",
@@ -173,32 +173,32 @@
             },
             {
               "endpoint": "/v1/audit/swap-simulation-proof",
-              "hits": 16
+              "hits": 15
             },
             {
               "endpoint": "/openapi.json",
-              "hits": 7
+              "hits": 5
             },
             {
-              "endpoint": "/api/v1/token-screener",
-              "hits": 5
+              "endpoint": "/v1/risk/institutional-token-report",
+              "hits": 4
             }
           ],
           "top_user_agents": [
             {
               "agent": "httpx / Syndicator",
-              "hits": 24
+              "hits": 25
             },
             {
               "agent": "lumiere-paycheck-prober/1.0",
               "hits": 24
             },
             {
-              "agent": "BrickBlueBot/0.1",
-              "hits": 21
+              "agent": "7Maps-bot/0.2",
+              "hits": 14
             },
             {
-              "agent": "Agent402 Crawler",
+              "agent": "SettledProbe/0.1",
               "hits": 12
             },
             {
@@ -206,7 +206,7 @@
               "hits": 11
             },
             {
-              "agent": "none",
+              "agent": "mcpregistry-bot/0.1",
               "hits": 10
             }
           ]
@@ -222,7 +222,7 @@
       "top_endpoints": [
         {
           "endpoint": "rugshield-402:/mcp",
-          "hits": 67
+          "hits": 85
         },
         {
           "endpoint": "canaryguard-402:/mcp",
@@ -230,11 +230,11 @@
         },
         {
           "endpoint": "canaryguard-402:/v1/sanitize",
-          "hits": 39
+          "hits": 41
         },
         {
           "endpoint": "rugshield-402:/v1/scan",
-          "hits": 25
+          "hits": 28
         },
         {
           "endpoint": "rugshield-402:/v1/scan/preview",
@@ -242,48 +242,48 @@
         },
         {
           "endpoint": "rugshield-402:/v1/audit/swap-simulation-proof",
-          "hits": 16
-        },
-        {
-          "endpoint": "canaryguard-402:/",
-          "hits": 14
+          "hits": 15
         },
         {
           "endpoint": "canaryguard-402:/bounty.html",
-          "hits": 9
+          "hits": 11
+        },
+        {
+          "endpoint": "canaryguard-402:/",
+          "hits": 11
         }
       ],
       "top_user_agents": [
         {
           "agent": "lumiere-paycheck-prober/1.0",
-          "hits": 71
+          "hits": 61
         },
         {
           "agent": "httpx / Syndicator",
-          "hits": 33
+          "hits": 30
         },
         {
-          "agent": "none",
+          "agent": "KeptvowBot/1.0",
           "hits": 24
         },
         {
-          "agent": "BrickBlueBot/0.1",
-          "hits": 22
-        },
-        {
-          "agent": "Agent402 Crawler",
+          "agent": "none",
           "hits": 20
         },
         {
-          "agent": "node",
+          "agent": "Agent402 Crawler",
           "hits": 16
         },
         {
-          "agent": "SentinelOracle/0.1",
+          "agent": "mcpbeat/0.1",
           "hits": 15
         },
         {
           "agent": "x402station/0.1",
+          "hits": 14
+        },
+        {
+          "agent": "mcpregistry-bot/0.1",
           "hits": 14
         }
       ]
@@ -297,7 +297,7 @@
   },
   "stripe": {
     "sync_mode": "live_api_secret",
-    "baseline_checked_utc": "2026-12-18T19:08:58.245550+00:00",
+    "baseline_checked_utc": "2026-12-18T22:45:24.158290+00:00",
     "available_usd": 0.0,
     "pending_usd": 0.0,
     "available_gbp": 0.0,
@@ -318,8 +318,8 @@
     "payouts_paid_gbp": 0,
     "sessions_total": 500,
     "sessions_paid": 0,
-    "sessions_open": 16,
-    "sessions_expired": 484,
+    "sessions_open": 15,
+    "sessions_expired": 485,
     "active_links_total": 15,
     "active_kurox_links": [
       {
@@ -392,7 +392,7 @@
         "id": "checkout_b2b-tech-intent-leads-csv-v1",
         "sessions_opened": 32,
         "sessions_paid": 0,
-        "sessions_expired": 31
+        "sessions_expired": 32
       }
     ],
     "active_geo_links": [
@@ -613,7 +613,7 @@
       "total_user_installs": 10,
       "own_runs_recorded": 0,
       "external_runs_est": 170,
-      "cycle_compute_usd": 0.6796,
+      "cycle_compute_usd": 0.6797,
       "billing_mode": "token_usage_plus_store_stats",
       "gross_usd": null,
       "note": "Apify REST API v2 does not expose Creator Store dollar payout ledgers (404); check Apify Console Monetization for finalized payout USD."
@@ -718,7 +718,88 @@
     }
   },
   "github": {
-    "repos": [],
+    "repos": [
+      {
+        "name": "ak10082247-max/agentfuel402",
+        "url": "https://github.com/ak10082247-max/agentfuel402",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-12-18T22:09:00Z"
+      },
+      {
+        "name": "ak10082247-max/canaryguard-402",
+        "url": "https://github.com/ak10082247-max/canaryguard-402",
+        "stars": 1,
+        "forks": 7,
+        "open_issues": 0,
+        "pushed_at": "2026-11-22T14:50:29Z"
+      },
+      {
+        "name": "ak10082247-max/rugshield-402",
+        "url": "https://github.com/ak10082247-max/rugshield-402",
+        "stars": 2,
+        "forks": 0,
+        "open_issues": 1,
+        "pushed_at": "2026-11-22T14:50:32Z"
+      },
+      {
+        "name": "ak10082247-max/ak10082247-max.github.io",
+        "url": "https://github.com/ak10082247-max/ak10082247-max.github.io",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-12-18T19:08:59Z"
+      },
+      {
+        "name": "ak10082247-max/x402-solana-base-sniper-bot",
+        "url": "https://github.com/ak10082247-max/x402-solana-base-sniper-bot",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 2,
+        "pushed_at": "2026-11-14T20:11:09Z"
+      },
+      {
+        "name": "ak10082247-max/elizaos-plugin-kurox-sentinel",
+        "url": "https://github.com/ak10082247-max/elizaos-plugin-kurox-sentinel",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-11-14T14:39:29Z"
+      },
+      {
+        "name": "ak10082247-max/solana-agent-kit-guard",
+        "url": "https://github.com/ak10082247-max/solana-agent-kit-guard",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-11-14T19:50:14Z"
+      },
+      {
+        "name": "ak10082247-max/plugin-canaryguard",
+        "url": "https://github.com/ak10082247-max/plugin-canaryguard",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-11-14T17:44:56Z"
+      },
+      {
+        "name": "ak10082247-max/agentkit-canaryguard",
+        "url": "https://github.com/ak10082247-max/agentkit-canaryguard",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-11-14T17:53:46Z"
+      },
+      {
+        "name": "ak10082247-max/qadam-flow",
+        "url": "https://github.com/ak10082247-max/qadam-flow",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-11-16T18:56:30Z"
+      }
+    ],
     "tracked_prs": [
       {
         "repo": "coinbase/agentkit",
@@ -869,9 +950,9 @@
       }
     ],
     "summary": {
-      "tracked_repos": 0,
-      "total_stars": 0,
-      "total_forks": 0,
+      "tracked_repos": 10,
+      "total_stars": 3,
+      "total_forks": 7,
       "prs_merged": 5,
       "prs_open": 15,
       "prs_total": 21
