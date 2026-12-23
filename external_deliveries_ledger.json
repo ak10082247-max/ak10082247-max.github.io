@@ -1,7 +1,27 @@
 {
-  "last_base_block": 74284618,
+  "last_base_block": 74364618,
   "last_solana_signature": "4Zh8osKA84PsDumVLG41MuKwbSyY2Qx85m1ZdCoouoLKiGtKf63rP6cYdZyZP9N1XJ95AT7z4TDjLA7vE7NuHzhL",
   "external_deliveries": [
+    {
+      "timestamp": "2026-12-23T20:17:29+00:00",
+      "chain": "base",
+      "server": "Base x402 (on-chain)",
+      "payer": "0x679ecda12e6a1f9fbe16dd91f73c43b86a1f54b2",
+      "amount_usdc": 0.005,
+      "endpoint": "on-chain USDC",
+      "tx_hash": "0xd119a0aed4613d4ad0f7cbcbe537f548a2c8b74b676d300b6c58a0ae834791e5",
+      "block": 74333367
+    },
+    {
+      "timestamp": "2026-12-23T19:06:31+00:00",
+      "chain": "base",
+      "server": "Base x402 (on-chain)",
+      "payer": "0x679ecda12e6a1f9fbe16dd91f73c43b86a1f54b2",
+      "amount_usdc": 0.01,
+      "endpoint": "on-chain USDC",
+      "tx_hash": "0x095ba5f83c59cf2217863a4c44608b944214f8c2e48cda6b62cc9094d2f8fb0b",
+      "block": 74312077
+    },
     {
       "timestamp": "2026-12-22T19:05:30+00:00",
       "chain": "base",
