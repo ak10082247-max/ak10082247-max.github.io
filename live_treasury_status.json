@@ -1,8 +1,8 @@
 {
-  "base_merchant_usdc": "0.289700",
+  "base_merchant_usdc": "0.299700",
   "solana_merchant_usdc": "0.02",
-  "timestamp": "2026-12-24T16:41:33.085085+00:00",
-  "external_deliveries_count": 54,
-  "external_usdc_total": "0.465700",
-  "last_sync": "2026-12-24T16:41:41.537105+00:00"
+  "timestamp": "2026-12-24T21:33:48.615275+00:00",
+  "external_deliveries_count": 55,
+  "external_usdc_total": "0.475700",
+  "last_sync": "2026-12-24T21:33:53.044871+00:00"
 }
