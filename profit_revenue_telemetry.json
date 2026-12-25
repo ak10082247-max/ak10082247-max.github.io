@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_utc": "2026-12-25T15:54:37.220701+00:00",
+  "generated_utc": "2026-12-25T21:03:01.883053+00:00",
   "scope": "Active Big-3 & Kurox Channels Only (AgentFuel402, CanaryGuard 402, RugShield 402, Kurox Stripe/npm, GEO Bureau)",
   "excluded_legacy": [
     "guard402",
@@ -10,11 +10,11 @@
     "agensi"
   ],
   "profit_overview": {
-    "verified_external_x402_usdc": 0.4757,
-    "verified_external_x402_tx_count": 55,
-    "treasury_vault_base_usdc": 0.2997,
+    "verified_external_x402_usdc": 0.4907,
+    "verified_external_x402_tx_count": 57,
+    "treasury_vault_base_usdc": 0.3147,
     "treasury_vault_solana_usdc": 0.02,
-    "treasury_vault_total_usdc": 0.3197,
+    "treasury_vault_total_usdc": 0.3347,
     "treasury_base_eth": 0.0,
     "treasury_solana_sol": 0.0,
     "stripe_gross_usd": 0.0,
@@ -22,10 +22,10 @@
     "stripe_gross_usd_eq": 0.0,
     "stripe_net_usd_eq": 0.0,
     "apify_verified_gross_usd": null,
-    "verified_cumulative_gross_usd": 0.4757,
-    "verified_cumulative_net_rev_usd": 0.4757,
+    "verified_cumulative_gross_usd": 0.4907,
+    "verified_cumulative_net_rev_usd": 0.4907,
     "verified_monthly_fixed_infra_usd": 14.5,
-    "estimated_monthly_net_vs_cumulative_usd": -14.02
+    "estimated_monthly_net_vs_cumulative_usd": -14.01
   },
   "infra_baseline": [
     {
@@ -61,7 +61,7 @@
         "health": {
           "ok": true,
           "status_code": 200,
-          "latency_ms": 72.8,
+          "latency_ms": 61.0,
           "version": "1.0.0"
         },
         "buffer_stats": null
@@ -76,23 +76,23 @@
         "health": {
           "ok": true,
           "status_code": 200,
-          "latency_ms": 100.6,
+          "latency_ms": 122.3,
           "version": "1.3.0"
         },
         "buffer_stats": {
           "buffer_count": 200,
           "paid_count": 6,
           "unpaid_probe_count": 200,
-          "avg_latency_ms": 0.92,
-          "latest_hit_utc": "2026-12-25T15:54:12.547Z",
+          "avg_latency_ms": 1.07,
+          "latest_hit_utc": "2026-12-25T21:02:35.925Z",
           "top_endpoints": [
             {
-              "endpoint": "/mcp",
-              "hits": 48
+              "endpoint": "/v1/sanitize",
+              "hits": 38
             },
             {
-              "endpoint": "/v1/sanitize",
-              "hits": 30
+              "endpoint": "/mcp",
+              "hits": 35
             },
             {
               "endpoint": "/",
@@ -100,24 +100,24 @@
             },
             {
               "endpoint": "/bounty.html",
-              "hits": 7
+              "hits": 10
             },
             {
-              "endpoint": "/api/v1/smart-money/dex-trades",
+              "endpoint": "/v1/llm-token-pricing",
               "hits": 5
             },
             {
-              "endpoint": "/v1/ondemand/market-snapshot",
-              "hits": 4
+              "endpoint": "/robots.txt",
+              "hits": 5
             }
           ],
           "top_user_agents": [
             {
-              "agent": "axios/1.14.0",
+              "agent": "agents-trust-probe/1",
               "hits": 25
             },
             {
-              "agent": "Mozilla/5.0",
+              "agent": "axios/1.14.0",
               "hits": 18
             },
             {
@@ -125,16 +125,16 @@
               "hits": 16
             },
             {
-              "agent": "x402-router-crawler/4.0",
-              "hits": 14
+              "agent": "none",
+              "hits": 15
             },
             {
-              "agent": "none",
-              "hits": 10
+              "agent": "Mozilla/5.0",
+              "hits": 9
             },
             {
               "agent": "JarvisClaw-HealthCheck/1.0",
-              "hits": 8
+              "hits": 9
             }
           ]
         }
@@ -149,65 +149,65 @@
         "health": {
           "ok": true,
           "status_code": 200,
-          "latency_ms": 76.5,
+          "latency_ms": 44.5,
           "version": "1.3.0"
         },
         "buffer_stats": {
           "buffer_count": 200,
           "paid_count": 0,
           "unpaid_probe_count": 200,
-          "avg_latency_ms": 10.96,
-          "latest_hit_utc": "2026-12-25T15:54:12.634Z",
+          "avg_latency_ms": 15.65,
+          "latest_hit_utc": "2026-12-25T21:02:35.992Z",
           "top_endpoints": [
             {
               "endpoint": "/mcp",
-              "hits": 63
+              "hits": 64
             },
             {
               "endpoint": "/v1/scan",
-              "hits": 29
+              "hits": 37
             },
             {
               "endpoint": "/v1/scan/preview",
-              "hits": 17
+              "hits": 18
             },
             {
               "endpoint": "/api/v1/smart-money/dex-trades",
-              "hits": 13
+              "hits": 15
             },
             {
               "endpoint": "/v1/audit/swap-simulation-proof",
-              "hits": 10
+              "hits": 12
             },
             {
-              "endpoint": "/api/v1/tgm/who-bought-sold",
-              "hits": 8
+              "endpoint": "/api/v1/smart-money/netflow",
+              "hits": 10
             }
           ],
           "top_user_agents": [
             {
               "agent": "httpx / Syndicator",
-              "hits": 32
+              "hits": 26
             },
             {
               "agent": "lumiere-paycheck-prober/1.0",
+              "hits": 24
+            },
+            {
+              "agent": "x402-router-crawler/4.0 fast-tier",
               "hits": 21
             },
             {
               "agent": "nohumans.directory-probe/1.0",
-              "hits": 14
+              "hits": 16
             },
             {
-              "agent": "x402-router-crawler/4.0 fast-tier",
-              "hits": 13
+              "agent": "algebra-executor/1",
+              "hits": 10
             },
             {
-              "agent": "vale-census-probe/0.1",
-              "hits": 12
-            },
-            {
-              "agent": "x402-router-crawler/4.0",
-              "hits": 12
+              "agent": "x402station/0.1",
+              "hits": 9
             }
           ]
         }
@@ -222,69 +222,69 @@
       "top_endpoints": [
         {
           "endpoint": "rugshield-402:/mcp",
-          "hits": 63
-        },
-        {
-          "endpoint": "canaryguard-402:/mcp",
-          "hits": 48
+          "hits": 64
         },
         {
           "endpoint": "canaryguard-402:/v1/sanitize",
-          "hits": 30
+          "hits": 38
         },
         {
           "endpoint": "rugshield-402:/v1/scan",
-          "hits": 29
+          "hits": 37
+        },
+        {
+          "endpoint": "canaryguard-402:/mcp",
+          "hits": 35
         },
         {
           "endpoint": "rugshield-402:/v1/scan/preview",
-          "hits": 17
+          "hits": 18
         },
         {
           "endpoint": "rugshield-402:/api/v1/smart-money/dex-trades",
-          "hits": 13
+          "hits": 15
+        },
+        {
+          "endpoint": "rugshield-402:/v1/audit/swap-simulation-proof",
+          "hits": 12
         },
         {
           "endpoint": "canaryguard-402:/",
           "hits": 11
-        },
-        {
-          "endpoint": "rugshield-402:/v1/audit/swap-simulation-proof",
-          "hits": 10
         }
       ],
       "top_user_agents": [
         {
           "agent": "lumiere-paycheck-prober/1.0",
-          "hits": 37
+          "hits": 40
+        },
+        {
+          "agent": "agents-trust-probe/1",
+          "hits": 32
         },
         {
           "agent": "httpx / Syndicator",
-          "hits": 35
-        },
-        {
-          "agent": "x402-router-crawler/4.0",
-          "hits": 26
-        },
-        {
-          "agent": "axios/1.14.0",
-          "hits": 25
-        },
-        {
-          "agent": "Mozilla/5.0",
-          "hits": 20
-        },
-        {
-          "agent": "vale-census-probe/0.1",
-          "hits": 18
-        },
-        {
-          "agent": "rokmcp-collector/0.2",
-          "hits": 16
+          "hits": 29
         },
         {
           "agent": "none",
-          "hits": 15
+          "hits": 22
+        },
+        {
+          "agent": "x402-router-crawler/4.0 fast-tier",
+          "hits": 21
+        },
+        {
+          "agent": "axios/1.14.0",
+          "hits": 18
+        },
+        {
+          "agent": "nohumans.directory-probe/1.0",
+          "hits": 18
+        },
+        {
+          "agent": "x402station/0.1",
+          "hits": 16
         }
       ]
     }
@@ -297,7 +297,7 @@
   },
   "stripe": {
     "sync_mode": "live_api_secret",
-    "baseline_checked_utc": "2026-12-25T15:54:37.039972+00:00",
+    "baseline_checked_utc": "2026-12-25T21:03:01.668548+00:00",
     "available_usd": 0.0,
     "pending_usd": 0.0,
     "available_gbp": 0.0,
@@ -318,8 +318,8 @@
     "payouts_paid_gbp": 0,
     "sessions_total": 500,
     "sessions_paid": 0,
-    "sessions_open": 19,
-    "sessions_expired": 481,
+    "sessions_open": 15,
+    "sessions_expired": 485,
     "active_links_total": 15,
     "active_kurox_links": [
       {
@@ -613,7 +613,7 @@
       "total_user_installs": 10,
       "own_runs_recorded": 0,
       "external_runs_est": 170,
-      "cycle_compute_usd": 1.8529,
+      "cycle_compute_usd": 1.9249,
       "billing_mode": "token_usage_plus_store_stats",
       "gross_usd": null,
       "note": "Apify REST API v2 does not expose Creator Store dollar payout ledgers (404); check Apify Console Monetization for finalized payout USD."
@@ -725,7 +725,7 @@
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "pushed_at": "2026-12-25T10:44:52Z"
+        "pushed_at": "2026-12-25T18:48:52Z"
       },
       {
         "name": "ak10082247-max/canaryguard-402",
@@ -749,7 +749,7 @@
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "pushed_at": "2026-12-25T08:27:40Z"
+        "pushed_at": "2026-12-25T15:54:38Z"
       },
       {
         "name": "ak10082247-max/x402-solana-base-sniper-bot",
