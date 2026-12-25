@@ -1,7 +1,7 @@
 # Kurox Big 3 x402 Revenue & Settlement Log
 
 > **Multi-Chain Merchant Treasury Flight Recorder**  
-> Last Synchronized: **2026-12-24 21:33:53 UTC**
+> Last Synchronized: **2026-12-25 01:49:32 UTC**
 
 ---
 
