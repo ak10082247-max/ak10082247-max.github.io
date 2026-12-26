@@ -1,7 +1,16 @@
 {
-  "last_base_block": 75519939,
+  "last_base_block": 75603836,
   "last_solana_signature": "4Zh8osKA84PsDumVLG41MuKwbSyY2Qx85m1ZdCoouoLKiGtKf63rP6cYdZyZP9N1XJ95AT7z4TDjLA7vE7NuHzhL",
   "external_deliveries": [
+    {
+      "timestamp": "2026-12-26T16:23:17.464Z",
+      "chain": "solana",
+      "server": "CanaryGuard-402",
+      "payer": "u1rpukfkjocnw8u9tvd2ivygnspfuxjhjk1i1wfsnsl",
+      "amount_usdc": 0.01,
+      "endpoint": "/v1/defi-yields-safe",
+      "tx_hash": "41RK1aiNYfHoBrjj8Fw4t7bA7q5DbwMg6nU1YJHi7bg7Q2TkobuhiLPNH1yDhqM4rXCUwz7SsHMnfn6o6Cb6fd6S"
+    },
     {
       "timestamp": "2026-12-25T20:13:10+00:00",
       "chain": "base",
