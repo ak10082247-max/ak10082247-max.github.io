@@ -366,7 +366,7 @@
         box.innerHTML = '<div style="color:#94a3b8;">Fetching free preview via /v1/scan/preview...</div>';
         try {
           const chain = token.startsWith('0x') ? 'base' : 'solana';
-          const res = await fetch('https://rugshield-402.onrender.com/v1/scan/preview', {
+          const res = await fetch('https://rugshield-402.ak10082247.workers.dev/v1/scan/preview', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ token_address: token, chain })
@@ -460,7 +460,7 @@
           const signature = await signer.signTypedData(domain, types, message);
           const paymentPayload = {
             x402Version: 2,
-            resource: { url: "https://rugshield-402.onrender.com/v1/scan" },
+            resource: { url: "https://rugshield-402.ak10082247.workers.dev/v1/scan" },
             accepted: {
               scheme: "exact",
               network: "eip155:8453",
@@ -478,7 +478,7 @@
           const box = document.getElementById('scanResult');
           box.innerHTML = '<div style="color:#38bdf8;">Gasless signature captured! Settling via x402 on Base...</div>';
 
-          const paidRes = await fetch('https://rugshield-402.onrender.com/v1/scan', {
+          const paidRes = await fetch('https://rugshield-402.ak10082247.workers.dev/v1/scan', {
             method: 'POST',
             headers: {
               'Content-Type': 'application/json',
@@ -509,11 +509,11 @@
     <div class="ticker-bar">
       <div class="ticker-title">Quick Pre-Trade Terminal Links</div>
       <div class="ticker-chips">
-        <a class="chip" href="https://rugshield-402.onrender.com/?token=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913" target="_blank" rel="noopener"><span>BASE</span> Native USDC</a>
-        <a class="chip" href="https://rugshield-402.onrender.com/?token=0x940181a94A35A4569E4529A3CDfB74e38FD98631" target="_blank" rel="noopener"><span>BASE</span> Aerodrome (AERO)</a>
-        <a class="chip" href="https://rugshield-402.onrender.com/?token=0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed" target="_blank" rel="noopener"><span>BASE</span> DEGEN</a>
-        <a class="chip" href="https://rugshield-402.onrender.com/?token=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263" target="_blank" rel="noopener"><span>SOL</span> BONK</a>
-        <a class="chip" href="https://rugshield-402.onrender.com/?token=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm" target="_blank" rel="noopener"><span>SOL</span> WIF</a>
+        <a class="chip" href="https://rugshield-402.ak10082247.workers.dev/?token=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913" target="_blank" rel="noopener"><span>BASE</span> Native USDC</a>
+        <a class="chip" href="https://rugshield-402.ak10082247.workers.dev/?token=0x940181a94A35A4569E4529A3CDfB74e38FD98631" target="_blank" rel="noopener"><span>BASE</span> Aerodrome (AERO)</a>
+        <a class="chip" href="https://rugshield-402.ak10082247.workers.dev/?token=0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed" target="_blank" rel="noopener"><span>BASE</span> DEGEN</a>
+        <a class="chip" href="https://rugshield-402.ak10082247.workers.dev/?token=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263" target="_blank" rel="noopener"><span>SOL</span> BONK</a>
+        <a class="chip" href="https://rugshield-402.ak10082247.workers.dev/?token=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm" target="_blank" rel="noopener"><span>SOL</span> WIF</a>
         <a class="chip" href="https://agentfuel402.ak10082247.workers.dev/v1/preview/sdk-live-spec" target="_blank" rel="noopener"><span>EDGE</span> Live SDK Spec Preview</a>
       </div>
     </div>
@@ -554,7 +554,7 @@
       <div class="service-card">
         <div>
           <h2>2. CanaryGuard 402</h2>
-          <a class="svc-url" href="https://canaryguard-402.onrender.com/" target="_blank" rel="noopener">https://canaryguard-402.onrender.com</a>
+          <a class="svc-url" href="https://canaryguard-402.ak10082247.workers.dev/" target="_blank" rel="noopener">https://canaryguard-402.ak10082247.workers.dev</a>
           <p class="svc-desc">Deterministic &lt;0.1ms AI prompt-injection firewall, EIP-712 &amp; MCP tool-poisoning auditor, wallet-drainer check, JSON repair, and Base/Solana safety telemetry (Coinbase CDP + PayAI).</p>
           <ul class="route-list">
             <li><code>POST /v1/sanitize</code> <span class="price">$0.010</span></li>
@@ -572,7 +572,7 @@
           </ul>
         </div>
         <div class="card-links">
-          <a class="card-link" href="https://canaryguard-402.onrender.com/mcp" target="_blank" rel="noopener">MCP /mcp</a>
+          <a class="card-link" href="https://canaryguard-402.ak10082247.workers.dev/mcp" target="_blank" rel="noopener">MCP /mcp</a>
           <a class="card-link" href="https://github.com/ak10082247-max/canaryguard-402" target="_blank" rel="noopener">GitHub</a>
           <a class="card-link" href="https://apify.com/kuroxreal/canaryguard-402" target="_blank" rel="noopener">Apify (Card)</a>
         </div>
@@ -582,7 +582,7 @@
       <div class="service-card">
         <div>
           <h2>3. RugShield 402</h2>
-          <a class="svc-url" href="https://rugshield-402.onrender.com/" target="_blank" rel="noopener">https://rugshield-402.onrender.com</a>
+          <a class="svc-url" href="https://rugshield-402.ak10082247.workers.dev/" target="_blank" rel="noopener">https://rugshield-402.ak10082247.workers.dev</a>
           <p class="svc-desc">Pre-trade DEX honeypot simulator on Base (Uniswap V2 calldata, LP lock verify, Sybil clusters) and Solana (Token-2022 extension audit + Jupiter/Raydium round-trip quote simulation) with Solana Actions.</p>
           <ul class="route-list">
             <li><code>POST /v1/scan</code> <span class="price">$0.010</span></li>
@@ -598,7 +598,7 @@
           </ul>
         </div>
         <div class="card-links">
-          <a class="card-link" href="https://rugshield-402.onrender.com/mcp" target="_blank" rel="noopener">MCP /mcp</a>
+          <a class="card-link" href="https://rugshield-402.ak10082247.workers.dev/mcp" target="_blank" rel="noopener">MCP /mcp</a>
           <a class="card-link" href="https://github.com/ak10082247-max/rugshield-402" target="_blank" rel="noopener">GitHub</a>
           <a class="card-link" href="https://apify.com/kuroxreal/rugshield-402" target="_blank" rel="noopener">Apify (Card)</a>
         </div>
@@ -667,11 +667,11 @@
     },
     "canaryguard-402": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://canaryguard-402.onrender.com/mcp"]
+      "args": ["-y", "mcp-remote", "https://canaryguard-402.ak10082247.workers.dev/mcp"]
     },
     "rugshield-402": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://rugshield-402.onrender.com/mcp"]
+      "args": ["-y", "mcp-remote", "https://rugshield-402.ak10082247.workers.dev/mcp"]
     }
   }
 }</div>

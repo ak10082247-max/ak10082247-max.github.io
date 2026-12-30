@@ -54,15 +54,15 @@ SERVERS = [
     },
     {
         "name": "CanaryGuard-402",
-        "url": "https://canaryguard-402.onrender.com",
-        "telemetry": "https://canaryguard-402.onrender.com/v1/telemetry/deliveries",
-        "warm": "https://canaryguard-402.onrender.com/health",
+        "url": "https://canaryguard-402.ak10082247.workers.dev",
+        "telemetry": "https://canaryguard-402.ak10082247.workers.dev/v1/telemetry/deliveries",
+        "warm": "https://canaryguard-402.ak10082247.workers.dev/health",
     },
     {
         "name": "RugShield-402",
-        "url": "https://rugshield-402.onrender.com",
-        "telemetry": "https://rugshield-402.onrender.com/v1/telemetry/deliveries",
-        "warm": "https://rugshield-402.onrender.com/health",
+        "url": "https://rugshield-402.ak10082247.workers.dev",
+        "telemetry": "https://rugshield-402.ak10082247.workers.dev/v1/telemetry/deliveries",
+        "warm": "https://rugshield-402.ak10082247.workers.dev/health",
     },
 ]
 
@@ -101,7 +101,7 @@ def enrich_token_live_data(client: httpx.Client, tok: dict) -> dict:
     preview_status = "Preview unavailable — run POST /v1/scan ($0.010 USDC)"
     try:
         pr = client.post(
-            "https://rugshield-402.onrender.com/v1/scan/preview",
+            "https://rugshield-402.ak10082247.workers.dev/v1/scan/preview",
             json={"token_address": addr, "chain": chain},
             timeout=5.0,
         )
@@ -499,8 +499,8 @@ def generate_alpha_signals_md(tokens: list[dict]):
         else:
             liq_str = "Live on terminal"
         risk_str = tok.get("preview_status") or "Run live /v1/scan ($0.010 USDC)"
-        term_url = f"https://rugshield-402.onrender.com/?token={addr}"
-        act_url = f"https://rugshield-402.onrender.com/api/actions/scan?token={addr}"
+        term_url = f"https://rugshield-402.ak10082247.workers.dev/?token={addr}"
+        act_url = f"https://rugshield-402.ak10082247.workers.dev/api/actions/scan?token={addr}"
 
         if chain == "SOLANA":
             action_links = f"[⚡ 1-Click Scan ($0.01)]({term_url}) · [👁️ Action API]({act_url})"
@@ -515,7 +515,7 @@ def generate_alpha_signals_md(tokens: list[dict]):
 
 > **Real-Time B2B Intent Feeds, Prompt Security & Pre-Trade Honeypot Intelligence**  
 > Last Updated: **{now_utc}**  
-> Powered by [AgentFuel402](https://agentfuel402.ak10082247.workers.dev), [CanaryGuard 402](https://canaryguard-402.onrender.com) & [RugShield 402](https://rugshield-402.onrender.com)  
+> Powered by [AgentFuel402](https://agentfuel402.ak10082247.workers.dev), [CanaryGuard 402](https://canaryguard-402.ak10082247.workers.dev) & [RugShield 402](https://rugshield-402.ak10082247.workers.dev)  
 > Dual-Chain x402 V2 (`eip155:8453` Base & `solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp` Solana) &bull; Credit Card checkout on [Apify Store](https://apify.com/kuroxreal)  
 > [Glama MCP Server (`agentfuel402`)](https://glama.ai/mcp/servers/ak10082247-max/agentfuel402) &bull; [Storefront](https://ak10082247-max.github.io)
 
@@ -524,7 +524,7 @@ def generate_alpha_signals_md(tokens: list[dict]):
 ## ⚡ Access Options (x402 Crypto or Credit Card)
 - **⚡ AgentFuel402 Edge Feeds (Pay-per-Call Base/Solana USDC + Free Previews)**: [`https://agentfuel402.ak10082247.workers.dev/v1/preview/leads`](https://agentfuel402.ak10082247.workers.dev/v1/preview/leads)
 - **💳 Apify Store (Credit Card / Free Monthly Credits)**: [`https://apify.com/kuroxreal`](https://apify.com/kuroxreal)
-- **🛡️ RugShield Web Terminal**: [`https://rugshield-402.onrender.com`](https://rugshield-402.onrender.com)
+- **🛡️ RugShield Web Terminal**: [`https://rugshield-402.ak10082247.workers.dev`](https://rugshield-402.ak10082247.workers.dev)
 
 ---
 
@@ -585,8 +585,8 @@ def generate_syndication_feeds(tokens: list[dict]):
         liq_note = f"${liq:,.0f} live pool liquidity" if isinstance(liq, (int, float)) and liq > 0 else "live pool telemetry"
         preview_note = tok.get("preview_status") or "Run live /v1/scan ($0.010 USDC)"
 
-        term_url = f"https://rugshield-402.onrender.com/?token={addr}"
-        action_url = f"https://rugshield-402.onrender.com/api/actions/scan?token={addr}"
+        term_url = f"https://rugshield-402.ak10082247.workers.dev/?token={addr}"
+        action_url = f"https://rugshield-402.ak10082247.workers.dev/api/actions/scan?token={addr}"
         title = f"[{chain.upper()}] ${sym} - {preview_note}"
         desc = (
             f"Pre-trade safety check for {chain.upper()} token ${sym} ({addr}) with {liq_note}. "

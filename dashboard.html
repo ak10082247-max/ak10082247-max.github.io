@@ -597,17 +597,17 @@
 
       const svcs = state.telemetry?.fleet?.services || [
         { id: "agentfuel402", name: "AgentFuel402", health_url: "https://agentfuel402.ak10082247.workers.dev/health" },
-        { id: "canaryguard-402", name: "CanaryGuard 402", health_url: "https://canaryguard-402.onrender.com/health", telemetry_url: "https://canaryguard-402.onrender.com/v1/telemetry/deliveries" },
-        { id: "rugshield-402", name: "RugShield 402", health_url: "https://rugshield-402.onrender.com/health", telemetry_url: "https://rugshield-402.onrender.com/v1/telemetry/deliveries" },
+        { id: "canaryguard-402", name: "CanaryGuard 402", health_url: "https://canaryguard-402.ak10082247.workers.dev/health", telemetry_url: "https://canaryguard-402.ak10082247.workers.dev/v1/telemetry/deliveries" },
+        { id: "rugshield-402", name: "RugShield 402", health_url: "https://rugshield-402.ak10082247.workers.dev/health", telemetry_url: "https://rugshield-402.ak10082247.workers.dev/v1/telemetry/deliveries" },
       ];
       const healthUrls = {
         "agentfuel402": "https://agentfuel402.ak10082247.workers.dev/health",
-        "canaryguard-402": "https://canaryguard-402.onrender.com/health",
-        "rugshield-402": "https://rugshield-402.onrender.com/health",
+        "canaryguard-402": "https://canaryguard-402.ak10082247.workers.dev/health",
+        "rugshield-402": "https://rugshield-402.ak10082247.workers.dev/health",
       };
       const telUrls = {
-        "canaryguard-402": "https://canaryguard-402.onrender.com/v1/telemetry/deliveries",
-        "rugshield-402": "https://rugshield-402.onrender.com/v1/telemetry/deliveries",
+        "canaryguard-402": "https://canaryguard-402.ak10082247.workers.dev/v1/telemetry/deliveries",
+        "rugshield-402": "https://rugshield-402.ak10082247.workers.dev/v1/telemetry/deliveries",
       };
 
       const fleetCalls = Promise.allSettled(svcs.map(async (s) => {
@@ -621,7 +621,7 @@
         if (telUrls[s.id]) {
           try {
             const td = await fetchJson(telUrls[s.id], {}, 9000);
-            const items = td.deliveries || [];
+            const items = td.deliveries || td.paid_deliveries || [];
             const epC = {}, uaC = {};
             let paid = Number(td.paid_count || 0), unpaid = 0, latSum = 0, latN = 0, latest = null;
             for (const it of items) {

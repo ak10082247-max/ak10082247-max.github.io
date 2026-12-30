@@ -72,7 +72,7 @@
       "description": "Deterministic prompt-injection firewall, invisible unicode smuggling neutralizer, and malformed JSON repair engine.",
       "price_usd": "0.010",
       "amount_micro": "10000",
-      "endpoint": "https://canaryguard-402.onrender.com/v1/sanitize",
+      "endpoint": "https://canaryguard-402.ak10082247.workers.dev/v1/sanitize",
       "apify_url": "https://apify.com/kuroxreal/canaryguard-402",
       "parameters": {
         "type": "object",
@@ -94,7 +94,7 @@
       "description": "Pre-trade DEX honeypot detection, tax simulation, LP lock check, and holder cluster risk audit on Base & Solana.",
       "price_usd": "0.010",
       "amount_micro": "10000",
-      "endpoint": "https://rugshield-402.onrender.com/v1/scan",
+      "endpoint": "https://rugshield-402.ak10082247.workers.dev/v1/scan",
       "apify_url": "https://apify.com/kuroxreal/rugshield-402",
       "parameters": {
         "type": "object",

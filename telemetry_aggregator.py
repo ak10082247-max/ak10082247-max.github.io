@@ -39,21 +39,21 @@ BIG3_SERVICES = [
     {
         "id": "canaryguard-402",
         "name": "CanaryGuard 402",
-        "infra": "Render Starter + 1GB Disk",
-        "health_url": "https://canaryguard-402.onrender.com/health",
-        "telemetry_url": "https://canaryguard-402.onrender.com/v1/telemetry/deliveries",
+        "infra": "Cloudflare Workers Edge",
+        "health_url": "https://canaryguard-402.ak10082247.workers.dev/health",
+        "telemetry_url": "https://canaryguard-402.ak10082247.workers.dev/v1/telemetry/deliveries",
         "monthly_fixed_usd": 7.25,
-        "price_range": "$0.010 - $0.020 USDC",
-        "endpoints_summary": "34 routes + /stats + /mcp",
+        "price_range": "$0.010 - $0.100 USDC",
+        "endpoints_summary": "28 routes + /v1/stats + /mcp",
     },
     {
         "id": "rugshield-402",
         "name": "RugShield 402",
-        "infra": "Render Starter + 1GB Disk",
-        "health_url": "https://rugshield-402.onrender.com/health",
-        "telemetry_url": "https://rugshield-402.onrender.com/v1/telemetry/deliveries",
+        "infra": "Cloudflare Workers Edge",
+        "health_url": "https://rugshield-402.ak10082247.workers.dev/health",
+        "telemetry_url": "https://rugshield-402.ak10082247.workers.dev/v1/telemetry/deliveries",
         "monthly_fixed_usd": 7.25,
-        "price_range": "$0.010 - $0.100 USDC",
+        "price_range": "$0.010 - $0.150 USDC",
         "endpoints_summary": "12 routes + Swap Sim + /mcp",
     },
 ]
@@ -233,7 +233,7 @@ def fetch_fleet_health_and_probes(client: httpx.Client) -> dict:
                 tr = client.get(svc["telemetry_url"], timeout=8.0)
                 if tr.status_code == 200:
                     td = tr.json()
-                    items = td.get("deliveries") or []
+                    items = td.get("deliveries") or td.get("paid_deliveries") or []
                     paid_c = int(td.get("paid_count") or 0)
                     buf_c = int(td.get("count") or len(items))
                     unpaid_c = sum(1 for it in items if not it.get("settled"))

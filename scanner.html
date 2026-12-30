@@ -86,7 +86,7 @@
     <!-- TAB 1: CanaryGuard -->
     <section id="tab-canary" class="panel active">
       <h2>CanaryGuard 402 — Prompt Injection &amp; Unicode Tag Inspector</h2>
-      <p class="desc">Calls <code>POST https://canaryguard-402.onrender.com/v1/sanitize/preview</code> cleanly with zero signup. Detects hidden Unicode Tags (<code>E0001–E007F</code>), zero-width smuggling, role delimiters, and private-key leaks.</p>
+      <p class="desc">Calls <code>POST https://canaryguard-402.ak10082247.workers.dev/v1/sanitize/preview</code> cleanly with zero signup. Detects hidden Unicode Tags (<code>E0001–E007F</code>), zero-width smuggling, role delimiters, and private-key leaks.</p>
       <div class="presets">
         <button class="preset-btn" onclick="setCanaryPreset('injection')">Direct Override</button>
         <button class="preset-btn" onclick="setCanaryPreset('tag')">Hidden Unicode Tag Attack</button>
@@ -138,7 +138,7 @@
     <!-- TAB 3: RugShield -->
     <section id="tab-rug" class="panel">
       <h2>RugShield 402 — Base (EVM) &amp; Solana (SPL / Token-2022) Auditor</h2>
-      <p class="desc">Runs <code>POST https://rugshield-402.onrender.com/v1/scan/preview</code> to inspect token metadata, mint/freeze authority, or honeypot risk before executing swaps.</p>
+      <p class="desc">Runs <code>POST https://rugshield-402.ak10082247.workers.dev/v1/scan/preview</code> to inspect token metadata, mint/freeze authority, or honeypot risk before executing swaps.</p>
       <div class="presets">
         <button class="preset-btn" onclick="setRugPreset('0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913')">Base USDC</button>
         <button class="preset-btn" onclick="setRugPreset('0x4200000000000000000000000000000000000006')">Base WETH</button>
@@ -253,7 +253,7 @@
       meta.textContent = 'Running deterministic inspection via CanaryGuard...';
       pre.textContent = '';
       try {
-        const res = await fetch('https://canaryguard-402.onrender.com/v1/sanitize/preview', {
+        const res = await fetch('https://canaryguard-402.ak10082247.workers.dev/v1/sanitize/preview', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ content, strict_mode: strictMode })
@@ -321,7 +321,7 @@
       meta.textContent = `Auditing ${chain} token via RugShield preview...`;
       pre.textContent = '';
       try {
-        const res = await fetch('https://rugshield-402.onrender.com/v1/scan/preview', {
+        const res = await fetch('https://rugshield-402.ak10082247.workers.dev/v1/scan/preview', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ token_address: token, chain, simulate_sell: false })

@@ -30,11 +30,11 @@ Add all three flagship servers to `claude_desktop_config.json`, `.cursor/mcp.jso
     },
     "canaryguard-402": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://canaryguard-402.onrender.com/mcp"]
+      "args": ["-y", "mcp-remote", "https://canaryguard-402.ak10082247.workers.dev/mcp"]
     },
     "rugshield-402": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://rugshield-402.onrender.com/mcp"]
+      "args": ["-y", "mcp-remote", "https://rugshield-402.ak10082247.workers.dev/mcp"]
     }
   }
 }
