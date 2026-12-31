@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_utc": "2026-12-31T01:58:13.129510+00:00",
+  "generated_utc": "2026-12-31T08:58:20.791567+00:00",
   "scope": "Active Big-3 & Kurox Channels Only (AgentFuel402, CanaryGuard 402, RugShield 402, Kurox Stripe/npm, GEO Bureau)",
   "excluded_legacy": [
     "guard402",
@@ -61,7 +61,7 @@
         "health": {
           "ok": true,
           "status_code": 200,
-          "latency_ms": 53.9,
+          "latency_ms": 102.7,
           "version": "1.0.0"
         },
         "buffer_stats": null
@@ -76,7 +76,7 @@
         "health": {
           "ok": true,
           "status_code": 200,
-          "latency_ms": 33.5,
+          "latency_ms": 39.8,
           "version": "1.3.0"
         },
         "buffer_stats": {
@@ -99,7 +99,7 @@
         "health": {
           "ok": true,
           "status_code": 200,
-          "latency_ms": 32.0,
+          "latency_ms": 24.9,
           "version": "1.3.0"
         },
         "buffer_stats": {
@@ -131,7 +131,7 @@
   },
   "stripe": {
     "sync_mode": "live_api_secret",
-    "baseline_checked_utc": "2026-12-31T01:58:12.880677+00:00",
+    "baseline_checked_utc": "2026-12-31T08:58:20.539447+00:00",
     "available_usd": 0.0,
     "pending_usd": 0.0,
     "available_gbp": 0.0,
@@ -447,7 +447,7 @@
       "total_user_installs": 10,
       "own_runs_recorded": 0,
       "external_runs_est": 170,
-      "cycle_compute_usd": 2.9277,
+      "cycle_compute_usd": 2.9877,
       "billing_mode": "token_usage_plus_store_stats",
       "gross_usd": null,
       "note": "Apify REST API v2 does not expose Creator Store dollar payout ledgers (404); check Apify Console Monetization for finalized payout USD."
@@ -559,7 +559,7 @@
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "pushed_at": "2026-12-30T23:44:06Z"
+        "pushed_at": "2026-12-31T06:39:11Z"
       },
       {
         "name": "ak10082247-max/canaryguard-402",
@@ -583,7 +583,7 @@
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "pushed_at": "2026-12-30T21:41:56Z"
+        "pushed_at": "2026-12-31T01:58:13Z"
       },
       {
         "name": "ak10082247-max/x402-solana-base-sniper-bot",
