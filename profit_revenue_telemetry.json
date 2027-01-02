@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_utc": "2027-01-02T00:26:17.450717+00:00",
+  "generated_utc": "2027-01-02T06:55:46.882549+00:00",
   "scope": "Active Big-3 & Kurox Channels Only (AgentFuel402, CanaryGuard 402, RugShield 402, Kurox Stripe/npm, GEO Bureau)",
   "excluded_legacy": [
     "guard402",
@@ -61,7 +61,7 @@
         "health": {
           "ok": true,
           "status_code": 200,
-          "latency_ms": 95.3,
+          "latency_ms": 71.4,
           "version": "1.0.0"
         },
         "buffer_stats": null
@@ -76,7 +76,7 @@
         "health": {
           "ok": true,
           "status_code": 200,
-          "latency_ms": 36.2,
+          "latency_ms": 43.6,
           "version": "1.3.0"
         },
         "buffer_stats": {
@@ -99,7 +99,7 @@
         "health": {
           "ok": true,
           "status_code": 200,
-          "latency_ms": 41.4,
+          "latency_ms": 22.5,
           "version": "1.3.0"
         },
         "buffer_stats": {
@@ -131,7 +131,7 @@
   },
   "stripe": {
     "sync_mode": "live_api_secret",
-    "baseline_checked_utc": "2027-01-02T00:26:17.093341+00:00",
+    "baseline_checked_utc": "2027-01-02T06:55:46.635348+00:00",
     "available_usd": 0.0,
     "pending_usd": 0.0,
     "available_gbp": 0.0,
@@ -152,8 +152,8 @@
     "payouts_paid_gbp": 0,
     "sessions_total": 500,
     "sessions_paid": 0,
-    "sessions_open": 29,
-    "sessions_expired": 471,
+    "sessions_open": 36,
+    "sessions_expired": 464,
     "active_links_total": 15,
     "active_kurox_links": [
       {
@@ -166,7 +166,7 @@
         "id": "checkout_kurox-api-starter-30d",
         "sessions_opened": 43,
         "sessions_paid": 0,
-        "sessions_expired": 40
+        "sessions_expired": 39
       },
       {
         "sku": "kurox-api-pro-90d",
@@ -176,9 +176,9 @@
         "url": "https://agentfuel402.ak10082247.workers.dev/v1/checkout/api-key?plan=pro",
         "brand": "Kurox",
         "id": "checkout_kurox-api-pro-90d",
-        "sessions_opened": 46,
+        "sessions_opened": 47,
         "sessions_paid": 0,
-        "sessions_expired": 43
+        "sessions_expired": 42
       },
       {
         "sku": "canaryguard-firewall-proxy-v1",
@@ -188,7 +188,7 @@
         "url": "https://agentfuel402.ak10082247.workers.dev/v1/checkout/bundle?sku=canaryguard",
         "brand": "Kurox",
         "id": "checkout_canaryguard-firewall-proxy-v1",
-        "sessions_opened": 41,
+        "sessions_opened": 42,
         "sessions_paid": 0,
         "sessions_expired": 38
       },
@@ -200,7 +200,7 @@
         "url": "https://agentfuel402.ak10082247.workers.dev/v1/checkout/bundle?sku=rugshield",
         "brand": "Kurox",
         "id": "checkout_rugshield-pretrade-scanner-v1",
-        "sessions_opened": 42,
+        "sessions_opened": 43,
         "sessions_paid": 0,
         "sessions_expired": 39
       },
@@ -212,7 +212,7 @@
         "url": "https://agentfuel402.ak10082247.workers.dev/v1/checkout/bundle?sku=dual",
         "brand": "Kurox",
         "id": "checkout_kurox-security-suite-bundle-v1",
-        "sessions_opened": 44,
+        "sessions_opened": 45,
         "sessions_paid": 0,
         "sessions_expired": 41
       },
@@ -224,7 +224,7 @@
         "url": "https://agentfuel402.ak10082247.workers.dev/v1/checkout/bundle?sku=csv-pack",
         "brand": "Kurox",
         "id": "checkout_b2b-tech-intent-leads-csv-v1",
-        "sessions_opened": 40,
+        "sessions_opened": 41,
         "sessions_paid": 0,
         "sessions_expired": 38
       }
@@ -447,7 +447,7 @@
       "total_user_installs": 10,
       "own_runs_recorded": 0,
       "external_runs_est": 170,
-      "cycle_compute_usd": 3.7629,
+      "cycle_compute_usd": 3.9898,
       "billing_mode": "token_usage_plus_store_stats",
       "gross_usd": null,
       "note": "Apify REST API v2 does not expose Creator Store dollar payout ledgers (404); check Apify Console Monetization for finalized payout USD."
@@ -459,96 +459,96 @@
         "name": "@kurox_real/x402-sniper-bot",
         "version": "1.1.1",
         "url": "https://www.npmjs.com/package/@kurox_real/x402-sniper-bot",
-        "downloads_1d": 124,
-        "downloads_7d": 763,
-        "downloads_30d": 6065
+        "downloads_1d": 129,
+        "downloads_7d": 828,
+        "downloads_30d": 5921
       },
       {
         "name": "action2mcp",
         "version": "1.0.0",
         "url": "https://www.npmjs.com/package/action2mcp",
-        "downloads_1d": 34,
-        "downloads_7d": 177,
-        "downloads_30d": 3112
+        "downloads_1d": 10,
+        "downloads_7d": 164,
+        "downloads_30d": 3082
       },
       {
         "name": "@kurox_real/rugshield-client",
         "version": "1.0.2",
         "url": "https://www.npmjs.com/package/@kurox_real/rugshield-client",
-        "downloads_1d": 8,
-        "downloads_7d": 92,
-        "downloads_30d": 440
+        "downloads_1d": 14,
+        "downloads_7d": 89,
+        "downloads_30d": 427
       },
       {
         "name": "@kurox_real/solana-agent-kit-guard",
         "version": "1.1.0",
         "url": "https://www.npmjs.com/package/@kurox_real/solana-agent-kit-guard",
-        "downloads_1d": 7,
-        "downloads_7d": 95,
-        "downloads_30d": 411
+        "downloads_1d": 17,
+        "downloads_7d": 103,
+        "downloads_30d": 422
       },
       {
         "name": "@kurox_real/canaryguard-client",
         "version": "1.1.2",
         "url": "https://www.npmjs.com/package/@kurox_real/canaryguard-client",
-        "downloads_1d": 5,
-        "downloads_7d": 74,
-        "downloads_30d": 385
+        "downloads_1d": 10,
+        "downloads_7d": 80,
+        "downloads_30d": 389
       },
       {
         "name": "@kurox_real/agentkit-canaryguard-402",
         "version": "1.1.0",
         "url": "https://www.npmjs.com/package/@kurox_real/agentkit-canaryguard-402",
-        "downloads_1d": 1,
-        "downloads_7d": 84,
-        "downloads_30d": 378
+        "downloads_1d": 10,
+        "downloads_7d": 72,
+        "downloads_30d": 386
       },
       {
         "name": "@kurox_real/plugin-canaryguard",
         "version": "1.1.0",
         "url": "https://www.npmjs.com/package/@kurox_real/plugin-canaryguard",
-        "downloads_1d": 1,
-        "downloads_7d": 92,
-        "downloads_30d": 359
+        "downloads_1d": 8,
+        "downloads_7d": 78,
+        "downloads_30d": 365
       },
       {
         "name": "elizaos-plugin-kurox-sentinel",
         "version": "1.0.5",
         "url": "https://www.npmjs.com/package/elizaos-plugin-kurox-sentinel",
-        "downloads_1d": 1,
-        "downloads_7d": 49,
-        "downloads_30d": 274
+        "downloads_1d": 2,
+        "downloads_7d": 51,
+        "downloads_30d": 269
       },
       {
         "name": "@kurox_real/agentkit-rugshield-402",
         "version": "1.0.2",
         "url": "https://www.npmjs.com/package/@kurox_real/agentkit-rugshield-402",
-        "downloads_1d": 0,
-        "downloads_7d": 35,
-        "downloads_30d": 219
+        "downloads_1d": 3,
+        "downloads_7d": 37,
+        "downloads_30d": 217
       },
       {
         "name": "@kurox_real/agentfuel402",
         "version": "1.0.1",
         "url": "https://www.npmjs.com/package/@kurox_real/agentfuel402",
-        "downloads_1d": 2,
-        "downloads_7d": 22,
-        "downloads_30d": 161
+        "downloads_1d": 6,
+        "downloads_7d": 28,
+        "downloads_30d": 165
       },
       {
         "name": "@kurox_real/plugin-rugshield-402",
         "version": "1.0.2",
         "url": "https://www.npmjs.com/package/@kurox_real/plugin-rugshield-402",
         "downloads_1d": 1,
-        "downloads_7d": 29,
-        "downloads_30d": 146
+        "downloads_7d": 28,
+        "downloads_30d": 144
       }
     ],
     "summary": {
       "package_count": 11,
-      "downloads_1d": 184,
-      "downloads_7d": 1512,
-      "downloads_30d": 11950
+      "downloads_1d": 210,
+      "downloads_7d": 1558,
+      "downloads_30d": 11787
     }
   },
   "github": {
@@ -559,7 +559,7 @@
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "pushed_at": "2027-01-01T23:49:39Z"
+        "pushed_at": "2027-01-02T06:37:32Z"
       },
       {
         "name": "ak10082247-max/canaryguard-402",
@@ -583,7 +583,7 @@
         "stars": 0,
         "forks": 0,
         "open_issues": 0,
-        "pushed_at": "2027-01-01T18:53:32Z"
+        "pushed_at": "2027-01-02T00:26:18Z"
       },
       {
         "name": "ak10082247-max/x402-solana-base-sniper-bot",
